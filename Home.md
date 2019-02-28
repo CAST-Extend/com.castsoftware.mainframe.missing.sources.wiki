@@ -27,11 +27,11 @@ The extension is published under GNU LGPL v3 open source license
 
 <a name="introduction"></a>
 # Introduction 
-This is an extension for finding DB2 tables used in the Cobol programs for which DDL is missing.
+This is an extension for list missing source file for mainframe(/cobol) application.
 
 <a name="situation"></a>
 # In what situation should you install this extension?
-If your application consists of Mainframe Cobol programs accessing DB2, use this extension to identify tables for which DDL's are missing.
+If your application consists of Mainframe(/Cobol) use this extension to identify missing source code.
 
 Use Cases of Extension:
 - 
