@@ -1,0 +1,150 @@
+Welcome to the com.castsoftware.mainframe.missing.sources wiki!
+
+
+>Warning: The Extension described in this document is delivered as-is. This Extension is made available by CAST Labs Community and governed by Open Source License. Please consider all necessary steps to validate and to test the Extension in your environment before using it in production.        
+The extension is published under GNU LGPL v3 open source license
+
+***
+
+# Table of content
+- [Introduction](#introduction)
+- [In what situation should you install this extension?](#situation)
+- [CAST AIP versions compatibility](#aipcompatibility)
+- [Supported DBMS servers](#supporteddbms)
+- [Configuration instructions](#configuration)
+- [Operation instructions](#Operation)
+   - [Source preparation and analysis configuration instructions](#preparation)
+   - [Analysis processing](#analysis)
+   - [Checks to be performed upon analysis](#checks)
+- [What results can you expect?](#expect)
+   - [List of custom objects](#objects)
+   - [List of links between custom objects](#links)
+   - [Sample graphical view in Enlighten](#graphical)
+   - [List of quality rules](#rules)
+- [Known issues](#KnownIssues)
+- [Limitations and potential enhancements](#limitations)
+- [Release Notes](#rn)
+
+<a name="introduction"></a>
+# Introduction 
+This is an extension for finding DB2 tables used in the Cobol programs for which DDL is missing.
+
+<a name="situation"></a>
+# In what situation should you install this extension?
+If your application consists of Mainframe Cobol programs accessing DB2, use this extension to identify tables for which DDL's are missing.
+
+Use Cases of Extension:
+- 
+During the initial analysis iteration in order to help detect incomplete Source code delivery. Once identified by the extension, the missing objects are supposed to be replaced with the actual database artifacts by completing the DB code delivery and then rerunning the analysis.
+
+1)	It increases the quality of the analysis and reduce the risk of the incomplete analysis.
+2)	It is harmless (in this v1.0.0) : KB is untouched
+
+<a name="aipcompatibility"></a>
+# CAST AIP versions compatibility
+
+This extension is compatible with all AIP versions from 8.3.0, and will be also in future versions.
+It has been tested with:    
+- CAST AIP 8.3.10
+
+<a name="supporteddbms"></a>
+# Supported DBMS servers
+
+This extension is compatible with the following DBMS servers (hosting the Analysis Service):
+
+| CAST AIP release       | CSS2 | Oracle | Microsoft |
+| -----------------------|:----:|:------:|:--------: |
+| All supported releases |   ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)  |    ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)   |    ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)    | 
+
+
+<a name="configuration"></a>
+# Configuration instructions
+
+Once registered, this extension is integrated to the normal process of CAST analysis.
+
+<a name="operation"></a>
+# Operation instructions
+
+* Download the extension from CAST Extension Downloader
+  * The CAST Extension Downloader is provided along with the CAST Installation
+* Install with CAST Server Manager
+  * Installing an extension with new CAST Schemas
+    * Launch CAST Server Manager from windows start menu and connect to the CAST Storage Service or commercial RDBMS that   is hosting your existing CAST schemas.
+    * Click Schema Installation or Database Installation on the toolbar
+    * Select either Application Analytics platform installation or Additional Analysis platform as per your requirements, then click Next.
+    * If you have downloaded any extensions with the CAST Extension Downloader (i.e. you have extensions located in %PROGRAMDATA%\CAST\CAST\Extensions), you will see Select Extension to Install view
+    * You now need to choose the Version you would like to install with CAST Server Manager. To do so use the drop down list in the Version column
+    * Once extension is selected for installation, click the Next button to continue.
+    * The CAST schema installation options will now be displayed.
+    * Click to Proceed to start the installation.
+    * On completion of the CAST schema installation process, your chosen extensions will also have been installed
+* Installing an extension with existing CAST schemas
+  * Launch CAST Server Manager from the Windows Start menu and connect to the CAST Storage Service or commercial RDBMS that is hosting your existing CAST schemas.
+  * Existing CAST schemas are listed in the CAST Server Manager window - if they have been installed as a "combined" installation (i.e. all at the same time) then they will be grouped together. Schemas that have been installed separately, will be listed separately.
+  * You must install the extensions to all the schemas used by your target Application
+Simply right click the "combined group" schema and then select Manage Extensions, you will see Select Extension to Install view
+  * You now need to choose the Version you would like to install with CAST Server Manager. To do so use the drop down list in the Version column
+  * Once extension is selected for installation, click the Next button to continue
+  * The CAST schema installation options will now be displayed
+  * Click to Proceed to start the installation
+  * On completion of the CAST schema installation process, your chosen extensions will also have been installed
+
+
+<a name="preparation"></a>
+## Source preparation and analysis configuration instructions
+NA
+
+<a name="analysis"></a>
+## Analysis processing
+
+Analyze your delivered application source code in the CAST Management Studio.
+
+## Checks to be performed upon analysis
+
+Once the Extension has been used in the CAST AIP analysis/snapshot process, this sections describes the typical outputs, results that can be expected, depending on the extension type. It present, the typical outputs, objects and links in case of extension of technology coverage that can be displayed in CAST Enlighten
+
+
+<a name="expect"></a>
+# What results can you expect?
+End application run:
+![ENDAPP](https://github.com/CAST-Extend/com.castsoftware.uc.checkanalysiscompleteness/blob/master/report.png)
+
+A report is created in CAST LISA folder with name "Missing_mainframe_sources_report%Y%m%d_%H%M%S.xlsx".
+
+![SampleReport](https://github.com/CAST-Extend/com.castsoftware.mainframe.missing.sources/blob/master/Report_Sample.png)
+
+After analysis, "Missing_Mainframe_Sources_report%Y%m%d_%H%M%S.xlsx" file will available in execute tab in CMS.
+
+Report consists of following columns:
+1. Referenced Source file Name
+2. Missing source
+3. Missing Source type
+
+## List of links between custom objects
+none
+
+<a name="graphical"></a>
+## Sample graphical view in Enlighten
+none
+
+<a name="rules"></a>
+## List of quality rules
+none
+
+
+<a name="knownIssues"></a>
+# Known issues
+
+- none
+
+<a name="limitations"></a>
+# Limitations and potential enhancements
+
+Missing objects from UA is not considered.
+
+<a name="rn"></a>
+# Release Notes
+
+## Version 1.0.0 Release Notes
+* Initial version created by Cast labs Community.
+
