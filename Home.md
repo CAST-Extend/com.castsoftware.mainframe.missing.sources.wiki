@@ -147,4 +147,7 @@ Missing objects from UA is not considered.
 
 ## Version 1.0.0 Release Notes
 * Initial version created by Cast labs Community.
+## Version 1.0.1 Release Notes
+* fixed jcl instream procedure
+
 
