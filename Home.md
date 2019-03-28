@@ -149,5 +149,6 @@ Missing objects from UA is not considered.
 * Initial version created by Cast labs Community.
 ## Version 1.0.1 Release Notes
 * fixed jcl instream procedure
-
+## Version 1.0.2 Release Notes
+* fixed spaces in the CICS Object Name
 
