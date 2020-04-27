@@ -151,4 +151,5 @@ Missing objects from UA is not considered.
 * fixed jcl instream procedure
 ## Version 1.0.2 Release Notes
 * fixed spaces in the CICS Object Name
-
+## Version 1.0.3 Release Notes
+*fixed minor issue
