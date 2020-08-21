@@ -153,3 +153,5 @@ Missing objects from UA is not considered.
 * fixed spaces in the CICS Object Name
 ## Version 1.0.3 Release Notes
 *fixed minor issue
+## Version 1.0.4 Release Notes
+*fixed minor issue
