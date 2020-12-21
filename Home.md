@@ -155,3 +155,5 @@ Missing objects from UA is not considered.
 *fixed minor issue
 ## Version 1.0.4 Release Notes
 *fixed minor issue
+## Version 1.0.5 Release Notes
+*added logic to remove duplicate rows in the excel
