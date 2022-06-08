@@ -152,10 +152,10 @@ Missing objects from UA is not considered.
 ## Version 1.0.2 Release Notes
 * fixed spaces in the CICS Object Name
 ## Version 1.0.3 Release Notes
-*fixed minor issue
+* fixed minor issue
 ## Version 1.0.4 Release Notes
-*fixed minor issue
+* fixed minor issue
 ## Version 1.0.5 Release Notes
-*added logic to remove duplicate rows in the excel
+* added logic to remove duplicate rows in the excel
 ## Version 1.0.6 Release Notes
-*Fixed bug 
+* Fixed bug 
